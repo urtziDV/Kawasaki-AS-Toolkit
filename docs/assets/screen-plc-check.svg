@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="696" viewBox="0 0 980 696" role="img" aria-label="kawasaki-as — PLC ↔ Kawasaki I/O cross-check">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <filter id="shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="980" height="696" rx="12" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="980" height="40" rx="12" fill="#111827"/>
+  <rect x="0" y="28" width="980" height="12" fill="#111827"/>
+  <line x1="0" y1="40" x2="980" y2="40" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="20" cy="20" r="6" fill="#EF4444"/>
+  <circle cx="40" cy="20" r="6" fill="#F59E0B"/>
+  <circle cx="60" cy="20" r="6" fill="#10B981"/>
+  <text x="490" y="25" text-anchor="middle" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600">kawasaki-as — PLC ↔ Kawasaki I/O cross-check</text>
+  <g font-family="JetBrains Mono, Cascadia Mono, Fira Code, Consolas, ui-monospace, monospace" font-size="13">
+  <text x="22" y="71" fill="#7DD3FC" font-weight="600" xml:space="preserve">$ kawasaki-as check-plc fixtures/e_series_day1.as fixtures/plc_io_tia.csv</text>
+  <text x="22" y="91" fill="#5EEAD4" font-weight="700" xml:space="preserve">PLC &lt;-&gt; Kawasaki I/O Cross-Check</text>
+  <text x="22" y="111" fill="#334155" font-weight="400" xml:space="preserve">================================</text>
+  <text x="22" y="131" fill="#CBD5E1" font-weight="400" xml:space="preserve">PLC rows analyzed:       8</text>
+  <text x="22" y="151" fill="#4ADE80" font-weight="600" xml:space="preserve">Matches:                 5</text>
+  <text x="22" y="171" fill="#F87171" font-weight="600" xml:space="preserve">Direction mismatches:    1</text>
+  <text x="22" y="191" fill="#F87171" font-weight="600" xml:space="preserve">BITS width mismatches:   1</text>
+  <text x="22" y="211" fill="#CBD5E1" font-weight="400" xml:space="preserve">Missing in robot:        1</text>
+  <text x="22" y="231" fill="#CBD5E1" font-weight="400" xml:space="preserve">Missing in PLC:          5</text>
+  <text x="22" y="251" fill="#CBD5E1" font-weight="400" xml:space="preserve">Comment discrepancies:   1</text>
+  <text x="22" y="271" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="291" fill="#F87171" font-weight="600" xml:space="preserve">[ERROR] Direction Mismatches:</text>
+  <text x="22" y="311" fill="#CBD5E1" font-weight="400" xml:space="preserve">  Row 8 (Robot_Home_Err): PLC direction is PLC-&gt;Robot (%Q2.2), but Kawasaki signal OX10 is a robot OUTPUT (1..999).</text>
+  <text x="22" y="331" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="351" fill="#F87171" font-weight="600" xml:space="preserve">[ERROR] BITS Range/Width Mismatches:</text>
+  <text x="22" y="371" fill="#CBD5E1" font-weight="400" xml:space="preserve">  Row 7 (Part_Code_Out) vs main:49: PLC defines range 17..20 (width 4), but robot uses BITS(17, 8) (17..24).</text>
+  <text x="22" y="391" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="411" fill="#FBBF24" font-weight="600" xml:space="preserve">[WARN] Defined in PLC CSV but unused/uncommented in robot:</text>
+  <text x="22" y="431" fill="#CBD5E1" font-weight="400" xml:space="preserve">  Row 9: WX1050 (Extra_PLC_Cmd)</text>
+  <text x="22" y="451" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="471" fill="#38BDF8" font-weight="400" xml:space="preserve">[INFO] External I/O in robot missing from PLC CSV:</text>
+  <text x="22" y="491" fill="#CBD5E1" font-weight="400" xml:space="preserve">  OX21 (21) &quot;Part Code Bit4&quot; — 1 ref(s)</text>
+  <text x="22" y="511" fill="#CBD5E1" font-weight="400" xml:space="preserve">  OX22 (22) &quot;Part Code Bit5&quot; — 1 ref(s)</text>
+  <text x="22" y="531" fill="#CBD5E1" font-weight="400" xml:space="preserve">  OX23 (23) &quot;Part Code Bit6&quot; — 1 ref(s)</text>
+  <text x="22" y="551" fill="#CBD5E1" font-weight="400" xml:space="preserve">  OX24 (24) &quot;Part Code Bit7&quot; — 1 ref(s)</text>
+  <text x="22" y="571" fill="#CBD5E1" font-weight="400" xml:space="preserve">  WX1010 (1010) &quot;Safety OK&quot; — 1 ref(s)</text>
+  <text x="22" y="591" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="611" fill="#38BDF8" font-weight="400" xml:space="preserve">[INFO] Comment Discrepancies:</text>
+  <text x="22" y="631" fill="#CBD5E1" font-weight="400" xml:space="preserve">  OX2: PLC=&quot;Release Part Sensor&quot; vs Robot=&quot;Gripper Open&quot;</text>
+  <text x="22" y="651" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="671" fill="#CBD5E1" font-weight="400" xml:space="preserve">exit code: 1</text>
+  </g>
+</svg>

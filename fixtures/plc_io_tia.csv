@@ -1,0 +1,9 @@
+Name;PLC_Address;Direction;Kawasaki_Signal;Width;Comment
+Gripper_Close;%I1.0;ROBOT_TO_PLC;OX1;1;Gripper Close
+Gripper_Open;%I1.1;ROBOT_TO_PLC;OX2;1;Release Part Sensor
+Cycle_Start;%Q1.0;PLC_TO_ROBOT;WX1001;1;Cycle Start
+Part_Present;%Q1.1;PLC_TO_ROBOT;WX1002;1;Part Present
+Job_Id_Word;%QW2;PLC_TO_ROBOT;1017..1024;8;PLC Job Bit0
+Part_Code_Out;%IW2;ROBOT_TO_PLC;17..20;4;Part Code Nibble
+Robot_Home_Err;%Q2.2;PLC_TO_ROBOT;OX10;1;Robot At Home
+Extra_PLC_Cmd;%Q3.0;PLC_TO_ROBOT;WX1050;1;Future Conveyor Ready

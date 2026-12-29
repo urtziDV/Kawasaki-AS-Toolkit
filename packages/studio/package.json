@@ -1,0 +1,19 @@
+{
+  "name": "@kawasaki-as/studio",
+  "version": "0.1.0",
+  "description": "Zero-command bilingual desktop studio and 4-step MCP setup wizard for Kawasaki AS Toolkit.",
+  "type": "module",
+  "bin": {
+    "kawasaki-as-studio": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@kawasaki-as/core": "*"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc --noEmit"
+  }
+}

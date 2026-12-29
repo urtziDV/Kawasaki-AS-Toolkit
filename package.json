@@ -1,0 +1,35 @@
+{
+  "name": "kawasaki-as-toolkit",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Offline-first Kawasaki AS backup parser, Git splitter/merger, commissioning diff, static linter, PLC I/O checker, CLI, and MCP server.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/urtziDV/Kawasaki-AS-Toolkit.git"
+  },
+  "homepage": "https://github.com/urtziDV/Kawasaki-AS-Toolkit#readme",
+  "bugs": {
+    "url": "https://github.com/urtziDV/Kawasaki-AS-Toolkit/issues"
+  },
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -b packages/core packages/cli packages/mcp packages/studio",
+    "typecheck": "tsc -p packages/core/tsconfig.json --noEmit && tsc -p packages/cli/tsconfig.json --noEmit && tsc -p packages/mcp/tsconfig.json --noEmit && tsc -p packages/studio/tsconfig.json --noEmit",
+    "studio": "node packages/studio/dist/index.js --open",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "node -e \"const fs=require('fs'); for (const p of ['packages/core/dist','packages/cli/dist','packages/mcp/dist','packages/studio/dist']) fs.rmSync(p,{recursive:true,force:true});\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}

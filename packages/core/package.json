@@ -1,0 +1,21 @@
+{
+  "name": "@kawasaki-as/core",
+  "version": "0.1.0",
+  "description": "Zero-dependency parser, lossless Git splitter/merger, geometric diff, static linter, signal tracer, and PLC I/O checker for Kawasaki AS backup files.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc --noEmit"
+  }
+}

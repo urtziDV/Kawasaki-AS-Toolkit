@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+fixtures/e_series_day1.as text eol=crlf
+fixtures/e_series_day2.as text eol=crlf
+fixtures/f_series_buggy.as text eol=lf
+*.jpg binary
+*.png binary

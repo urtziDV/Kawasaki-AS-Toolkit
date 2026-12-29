@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="556" viewBox="0 0 1020 556" role="img" aria-label="kawasaki-as — static AS linter (f_series_buggy.as)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <filter id="shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="1020" height="556" rx="12" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1020" height="40" rx="12" fill="#111827"/>
+  <rect x="0" y="28" width="1020" height="12" fill="#111827"/>
+  <line x1="0" y1="40" x2="1020" y2="40" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="20" cy="20" r="6" fill="#EF4444"/>
+  <circle cx="40" cy="20" r="6" fill="#F59E0B"/>
+  <circle cx="60" cy="20" r="6" fill="#10B981"/>
+  <text x="510" y="25" text-anchor="middle" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600">kawasaki-as — static AS linter (f_series_buggy.as)</text>
+  <g font-family="JetBrains Mono, Cascadia Mono, Fira Code, Consolas, ui-monospace, monospace" font-size="13">
+  <text x="22" y="71" fill="#7DD3FC" font-weight="600" xml:space="preserve">$ kawasaki-as audit fixtures/f_series_buggy.as</text>
+  <text x="22" y="91" fill="#5EEAD4" font-weight="700" xml:space="preserve">Audit Result: 7 error(s), 5 warning(s), 6 info</text>
+  <text x="22" y="111" fill="#CBD5E1" font-weight="400" xml:space="preserve">Signal limits: OUT=512, IN=512, INT=512</text>
+  <text x="22" y="131" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="151" fill="#F87171" font-weight="600" xml:space="preserve">[ERROR] AS003  autostart.pc:46  PC program 'autostart.pc' has a WHILE loop without TWAIT/SWAIT/WAIT (risk of high CPU load).</text>
+  <text x="22" y="171" fill="#F87171" font-weight="600" xml:space="preserve">[ERROR] AS001  main:20  CALL target program 'nonexistent_sub' does not exist in backup.</text>
+  <text x="22" y="191" fill="#F87171" font-weight="600" xml:space="preserve">[ERROR] AS002  main:21  GOTO target label '999' does not exist in program 'main'.</text>
+  <text x="22" y="211" fill="#F87171" font-weight="600" xml:space="preserve">[ERROR] AS005  main:22  Attempting to write to external input signal WX1005 (1005).</text>
+  <text x="22" y="231" fill="#F87171" font-weight="600" xml:space="preserve">[ERROR] AS004  main:24  Signal WX1999 (1999) is outside configured controller limits (out:512, in:512, int:512).</text>
+  <text x="22" y="251" fill="#F87171" font-weight="600" xml:space="preserve">[ERROR] AS004  main:25  BITS(509, 8) range 509..516 exceeds controller output bounds (1..512).</text>
+  <text x="22" y="271" fill="#F87171" font-weight="600" xml:space="preserve">[ERROR] AS009  main:28  Motion instruction 'LMOVE' references undefined point 'p_undefined'.</text>
+  <text x="22" y="291" fill="#FBBF24" font-weight="600" xml:space="preserve">[WARN]  AS008  .REALS:61  Real variable 'unused_real' declared in .REALS is never referenced in any program.</text>
+  <text x="22" y="311" fill="#FBBF24" font-weight="600" xml:space="preserve">[WARN]  AS008  .TRANS:56  Point 'p_orphan' declared in .TRANS is never referenced in any program.</text>
+  <text x="22" y="331" fill="#FBBF24" font-weight="600" xml:space="preserve">[WARN]  AS006  main:27  BITS(5, 8) (5..12) overlaps with BITS(1, 8) (1..8) in 'main'.</text>
+  <text x="22" y="351" fill="#FBBF24" font-weight="600" xml:space="preserve">[WARN]  AS010  motion_mixed_frame:39  Program 'motion_mixed_frame' switches TOOL multiple times (t_work -&gt; t_alt); verify active tool frame.</text>
+  <text x="22" y="371" fill="#FBBF24" font-weight="600" xml:space="preserve">[WARN]  AS010  motion_no_frame:33  Motion 'LMOVE' runs before TOOL and BASE is explicitly set in program 'motion_no_frame'.</text>
+  <text x="22" y="391" fill="#38BDF8" font-weight="400" xml:space="preserve">[INFO]  AS011  dead_sub:42  Program 'dead_sub' is never called by CALL, PCEXECUTE, or IFP.</text>
+  <text x="22" y="411" fill="#38BDF8" font-weight="400" xml:space="preserve">[INFO]  AS007  main:23  Signal OX35 (35) is used without a comment in .SIG_COMMENT.</text>
+  <text x="22" y="431" fill="#38BDF8" font-weight="400" xml:space="preserve">[INFO]  AS007  main:24  Signal WX1999 (1999) is used without a comment in .SIG_COMMENT.</text>
+  <text x="22" y="451" fill="#38BDF8" font-weight="400" xml:space="preserve">[INFO]  AS007  main:25  BITS(509, 8) has 8/8 signals without comments in .SIG_COMMENT.</text>
+  <text x="22" y="471" fill="#38BDF8" font-weight="400" xml:space="preserve">[INFO]  AS007  main:26  BITS(1, 8) has 6/8 signals without comments in .SIG_COMMENT.</text>
+  <text x="22" y="491" fill="#38BDF8" font-weight="400" xml:space="preserve">[INFO]  AS007  main:27  BITS(5, 8) has 8/8 signals without comments in .SIG_COMMENT.</text>
+  <text x="22" y="511" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="531" fill="#CBD5E1" font-weight="400" xml:space="preserve">exit code: 1</text>
+  </g>
+</svg>

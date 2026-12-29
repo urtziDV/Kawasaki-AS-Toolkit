@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="556" viewBox="0 0 920 556" role="img" aria-label="kawasaki-as — inspect &amp; trace (e_series_day1.as)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <filter id="shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="920" height="556" rx="12" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="920" height="40" rx="12" fill="#111827"/>
+  <rect x="0" y="28" width="920" height="12" fill="#111827"/>
+  <line x1="0" y1="40" x2="920" y2="40" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="20" cy="20" r="6" fill="#EF4444"/>
+  <circle cx="40" cy="20" r="6" fill="#F59E0B"/>
+  <circle cx="60" cy="20" r="6" fill="#10B981"/>
+  <text x="460" y="25" text-anchor="middle" fill="#94A3B8" font-family="ui-sans-serif, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600">kawasaki-as — inspect &amp; trace (e_series_day1.as)</text>
+  <g font-family="JetBrains Mono, Cascadia Mono, Fira Code, Consolas, ui-monospace, monospace" font-size="13">
+  <text x="22" y="71" fill="#7DD3FC" font-weight="600" xml:space="preserve">$ kawasaki-as inspect fixtures/e_series_day1.as</text>
+  <text x="22" y="91" fill="#5EEAD4" font-weight="700" xml:space="preserve">Kawasaki AS Backup Summary</text>
+  <text x="22" y="111" fill="#334155" font-weight="400" xml:space="preserve">==========================</text>
+  <text x="22" y="131" fill="#CBD5E1" font-weight="400" xml:space="preserve">Robot Model:       BX200L-B001</text>
+  <text x="22" y="151" fill="#CBD5E1" font-weight="400" xml:space="preserve">Controller Series: E</text>
+  <text x="22" y="171" fill="#CBD5E1" font-weight="400" xml:space="preserve">Software Version:  AS_010500_E01</text>
+  <text x="22" y="191" fill="#CBD5E1" font-weight="400" xml:space="preserve">Axes:              6</text>
+  <text x="22" y="211" fill="#CBD5E1" font-weight="400" xml:space="preserve">Signal Limits:     OUT=512 IN=512 INT=512</text>
+  <text x="22" y="231" fill="#CBD5E1" font-weight="400" xml:space="preserve">Line Ending:       CRLF (107 lines, 14 sections)</text>
+  <text x="22" y="251" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="271" fill="#E2E8F0" font-weight="600" xml:space="preserve">Counts: 4 programs (1 PC, 0 local), 5 .TRANS, 2 .JOINTS, 2 .REALS, 0 .INTEGER, 1 .STRINGS, 24 signal comments, 0 dedicated I/O</text>
+  <text x="22" y="291" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="311" fill="#E2E8F0" font-weight="600" xml:space="preserve">Programs:</text>
+  <text x="22" y="331" fill="#A5B4FC" font-weight="400" xml:space="preserve">  [AS ] main                       15 lines  2 calls  2 motions  7 sig-refs</text>
+  <text x="22" y="351" fill="#A5B4FC" font-weight="400" xml:space="preserve">  [AS ] pick_part                   7 lines  0 calls  3 motions  2 sig-refs</text>
+  <text x="22" y="371" fill="#A5B4FC" font-weight="400" xml:space="preserve">  [AS ] place_part                  6 lines  0 calls  3 motions  2 sig-refs</text>
+  <text x="22" y="391" fill="#34D399" font-weight="600" xml:space="preserve">  [PC ] autostart.pc                8 lines  0 calls  0 motions  3 sig-refs</text>
+  <text x="22" y="411" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="431" fill="#7DD3FC" font-weight="600" xml:space="preserve">$ kawasaki-as trace fixtures/e_series_day1.as 1020</text>
+  <text x="22" y="451" fill="#5EEAD4" font-weight="700" xml:space="preserve">Signal Trace for &quot;1020&quot; (signal, 1 match(es))</text>
+  <text x="22" y="471" fill="#334155" font-weight="400" xml:space="preserve">============================================================</text>
+  <text x="22" y="491" fill="#CBD5E1" font-weight="400" xml:space="preserve"> </text>
+  <text x="22" y="511" fill="#CBD5E1" font-weight="400" xml:space="preserve">WX1020 (1020, input) — &quot;PLC Job Bit3&quot;</text>
+  <text x="22" y="531" fill="#38BDF8" font-weight="400" xml:space="preserve">  [BITS_READ 1017..1024] main:46  job_id = BITS(1017, 8)</text>
+  </g>
+</svg>

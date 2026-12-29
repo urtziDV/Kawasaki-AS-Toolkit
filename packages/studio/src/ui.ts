@@ -1327,11 +1327,37 @@ export function renderStudioHtml(config: StudioUiConfig): string {
     } catch (err) { toast(err.message, true); }
   });
 
-  // Init
+  // Init (supports optional ?lang=es|en&tab=...&step=1..4&demo=day1|buggy|diff|plc)
+  const params = new URLSearchParams(window.location.search);
+  const qLang = params.get("lang");
+  if (qLang === "es" || qLang === "en") lang = qLang;
+  const qTab = params.get("tab") || INITIAL_TAB;
+  const qStep = Number.parseInt(params.get("step") || "1", 10);
+  const qDemo = params.get("demo");
+
   applyLang();
-  switchTab(INITIAL_TAB);
-  setWizardStep(1);
-  loadSystem().catch((err) => toast(err.message, true));
+  switchTab(qTab);
+  setWizardStep(Number.isInteger(qStep) && qStep >= 1 && qStep <= 4 ? qStep : 1);
+  loadSystem()
+    .then(async () => {
+      if (qDemo === "day1" || qDemo === "buggy") {
+        await loadDemoMain(qDemo);
+      } else if (qDemo === "diff") {
+        const [d1, d2] = await Promise.all([api("/api/demo/day1"), api("/api/demo/day2")]);
+        diffOld = { name: d1.fileName, content: d1.content };
+        diffNew = { name: d2.fileName, content: d2.content };
+        document.getElementById("oldFileLabel").textContent = d1.fileName;
+        document.getElementById("newFileLabel").textContent = d2.fileName;
+        await runDiff();
+      } else if (qDemo === "plc") {
+        await loadDemoMain("day1");
+        const d = await api("/api/demo/plc");
+        plcCsv = { name: d.fileName, content: d.content };
+        document.getElementById("plcFileLabel").textContent = d.fileName;
+        await runPlc();
+      }
+    })
+    .catch((err) => toast(err.message, true));
 })();
 </script>
 </body>

@@ -49,6 +49,33 @@ For editing Kawasaki AS code inside VS Code (syntax highlighting, snippets, auto
 
 ---
 
+## Desktop Studio & 4-Step MCP Wizard
+
+Real screenshots from the built-in zero-command desktop interface (`Kawasaki-AS-Toolkit.bat` and `setup-mcp.bat`). See the illustrated step-by-step guide in Spanish: **[docs/manual-mcp.es.md](docs/manual-mcp.es.md)**.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/assets/studio-wizard-step1.png" alt="MCP Setup Wizard Step 1: System Check" width="100%" /><br />
+      <sub><b>Step 1 — System Check:</b> Verifies Node.js, MCP/CLI builds &amp; demo fixtures automatically.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/assets/studio-wizard-step3.png" alt="MCP Setup Wizard Step 3: AI Apps" width="100%" /><br />
+      <sub><b>Step 3 — AI Apps:</b> Auto-detects 10 MCP clients and safely backs up existing configs as <code>.bak</code>.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/assets/studio-inspect.png" alt="Desktop Studio Inspect and Code Viewer" width="100%" /><br />
+      <sub><b>Inspect &amp; Code Viewer:</b> Drag-and-drop any <code>.as</code> backup, view specs &amp; browse syntax-highlighted programs.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/assets/studio-audit.png" alt="Desktop Studio Static AS Auditor" width="100%" /><br />
+      <sub><b>Interactive Static Auditor:</b> Filter <code>AS001</code>–<code>AS011</code> findings and click any row to jump to the exact line.</sub>
+    </td>
+  </tr>
+</table>
+
 ## Screenshots & CLI Output
 
 Real outputs generated directly from the built `kawasaki-as` CLI against the included synthetic E-series and F-series fixtures (`node scripts/generate-assets.mjs`):
@@ -255,6 +282,7 @@ node packages/cli/dist/index.js check-plc fixtures/e_series_day1.as fixtures/plc
 | Path | Description |
 | :--- | :--- |
 | [README.es.md](README.es.md) | Spanish README (Documentación completa en español) |
+| [docs/manual-mcp.es.md](docs/manual-mcp.es.md) | Illustrated step-by-step MCP &amp; Desktop Studio manual (Spanish) |
 | [CHANGELOG.md](CHANGELOG.md) | Release history & version changes |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Monorepo design, lossless manifest IR & future extension points |
 | [SECURITY.md](SECURITY.md) | Offline-first guarantees, planned Block 2 policy & vulnerability reporting |

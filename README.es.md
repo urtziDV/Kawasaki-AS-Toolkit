@@ -49,6 +49,33 @@ Para editar código Kawasaki AS dentro de VS Code (resaltado de sintaxis, snippe
 
 ---
 
+## Desktop Studio y Asistente MCP de 4 pasos
+
+Capturas reales de la app visual sin comandos (`Kawasaki-AS-Toolkit.bat` y `setup-mcp.bat`). Tienes el manual paso a paso completo con imágenes aquí: **[docs/manual-mcp.es.md](docs/manual-mcp.es.md)**.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/assets/studio-wizard-step1.png" alt="Asistente MCP Paso 1: Comprobación del entorno" width="100%" /><br />
+      <sub><b>Paso 1 — Tu PC:</b> Verifica automáticamente Node.js, motores MCP/CLI y demos.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/assets/studio-wizard-step3.png" alt="Asistente MCP Paso 3: Apps de IA" width="100%" /><br />
+      <sub><b>Paso 3 — Apps de IA:</b> Autodetecta 10 clientes MCP y guarda copia <code>.bak</code> antes de modificar nada.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/assets/studio-inspect.png" alt="Desktop Studio Inspector y Visor de Código" width="100%" /><br />
+      <sub><b>Inspector y Visor:</b> Arrastra un <code>.as</code>, consulta specs reales y abre cualquier programa coloreado.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/assets/studio-audit.png" alt="Desktop Studio Auditor Estático AS" width="100%" /><br />
+      <sub><b>Auditor Interactivo:</b> Filtra <code>AS001</code>–<code>AS011</code> y pulsa cualquier fila para saltar a la línea exacta.</sub>
+    </td>
+  </tr>
+</table>
+
 ## Capturas y salida del CLI
 
 Salidas reales generadas directamente desde el CLI compilado `kawasaki-as` contra los fixtures sintéticos de serie E y serie F (`node scripts/generate-assets.mjs`):
@@ -255,6 +282,7 @@ node packages/cli/dist/index.js check-plc fixtures/e_series_day1.as fixtures/plc
 | Ruta | Descripción |
 | :--- | :--- |
 | [README.md](README.md) | Documentación principal en inglés |
+| [docs/manual-mcp.es.md](docs/manual-mcp.es.md) | **Manual ilustrado paso a paso de uso del MCP y Desktop Studio** |
 | [CHANGELOG.md](CHANGELOG.md) | Historial de versiones y cambios |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Arquitectura del monorepo, `manifest.json` sin pérdida y puntos de extensión |
 | [SECURITY.md](SECURITY.md) | Garantías offline-first, política del futuro Bloque 2 y reporte de vulnerabilidades |
